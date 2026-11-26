@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Shreeraksha Kulal
 
-🎓 4th Semester Computer Science Engineering Student  
+🎓 5th Semester Computer Science Engineering Student  
 🏫 Vidyavardhaka College of Engineering, Mysore  
 
 💻 Passionate about programming, problem solving, and software development.  
